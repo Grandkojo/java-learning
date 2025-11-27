@@ -40,6 +40,7 @@ public class Highway {
         // fordMustang.applyBrakes();
         // kitt.applyBrakes();
         kitt.emergencyOverride();
+        // Math.random() * 3 + 1
     }
 }
 
